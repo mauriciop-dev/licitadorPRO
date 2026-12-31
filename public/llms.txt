@@ -1,0 +1,31 @@
+# LicitadorPro — Arquitectura de Licitaciones · Consultoría Estratégica
+
+> Ingeniería operativa para ganar licitaciones. De los pliegos a la adjudicación, sin carga operativa para tu empresa.
+
+## ¿Qué es LicitadorPro?
+LicitadorPro (`https://licitadorpro.com`) es una firma B2B de ingeniería operativa, arquitectura contractual y outsourcing de licitaciones bajo un modelo **Service-as-a-Software**. A diferencia de los softwares genéricos que dejan el trabajo pesado al cliente, nuestro equipo asume la carga operativa de punta a punta: habilitación, auditoría de pliegos, estructuración documental y radicación en plataforma.
+
+## Verticales de Servicio
+
+### 1. Contratación Estatal Colombia — SECOP II (`/secop`)
+- **Dirigido a:** Empresas colombianas, constructoras, consultoras, proveedoras de bienes y servicios que pierden contratos públicos por errores de forma, falta de tiempo para leer pliegos extensos o subsanaciones vencidas.
+- **Servicios:** Activación y validación en SECOP II, revisión de Registro Único de Proponentes (RUP) y códigos UNSPSC, auditoría de capacidad financiera y residual, estructuración técnica/jurídica y radicación puntual de ofertas.
+- **URL:** https://licitadorpro.com/secop
+
+### 2. Licitaciones Internacionales y ONU — UNGM (`/onu`)
+- **Dirigido a:** Pymes, empresas y consultores de Colombia y Latinoamérica que desean convertirse en proveedores de agencias de Naciones Unidas (PNUD, UNICEF, ACNUR, OPS) y banca multilateral.
+- **Servicios:** Registro y validación en UNGM (Nivel Básico, Nivel 1 y Nivel 2), traducción técnica bilingüe (español/inglés), preparación de propuestas bajo formatos RFQ, ITB y RFP, y cumplimiento de criterios de sostenibilidad.
+- **URL:** https://licitadorpro.com/onu
+
+### 3. Proveedores Corporativos — SAP Ariba y Oracle (`/ariba-oracle`)
+- **Dirigido a:** Empresas B2B invitadas a licitar con grandes corporaciones (petróleo, minería, telecomunicaciones, banca, consumo masivo).
+- **Servicios:** Onboarding acelerado en SAP Ariba Network y Oracle Supplier Portal, diligenciamiento de cuestionarios de homologación (HSEQ, SARLAFT, financieros), carga de matrices de precios y acompañamiento táctico en subastas inversas en vivo.
+- **URL:** https://licitadorpro.com/ariba-oracle
+
+## Portal de Clientes (`/dashboard`)
+Espacio privado para clientes activos donde pueden hacer seguimiento en tiempo real a sus procesos por etapa (`Diagnóstico`, `Revisión Documental`, `Radicación`), consultar veredictos de viabilidad y cargar documentos base de forma segura.
+
+## Contacto y Diagnóstico
+- **Sitio web:** https://licitadorpro.com
+- **Correo:** contacto@licitadorpro.com
+- **Diagnóstico rápido:** Disponible mediante formulario en cada vertical (`/secop`, `/onu`, `/ariba-oracle`) y atención directa por WhatsApp.

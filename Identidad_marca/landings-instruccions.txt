@@ -1,0 +1,68 @@
+
+Estructura común de alto impacto (Arquitectura de cada Landing)
+
+Cada página sigue un flujo diseñado para eliminar fricción y llevar al prospecto a agendar una auditoría o escribir por WhatsApp:
+1. Hero Section (Claridad inmediata del dolor): Título directo al problema, subtítulo con la solución (outsourcing de punta a punta), botón primario de contacto directo a WhatsApp con mensaje prellenado y botón secundario de registro en el portal.
+2. El Dolor vs. La Solución: Comparativa rápida entre perder licitaciones por errores de forma/tiempos y delegar la operación en un equipo experto.
+3. Qué incluye el servicio (3 pasos claros): Diagnóstico/Registro, Estructuración y Revisión Documental, y Radicación en Plataforma.
+4. Bloque Q&A (Optimizado para SEO y motores de respuesta IA/GEO): Preguntas frecuentes reales que buscan los empresarios en Colombia.
+5. CTA Final: Cierre enfocado en evitar descalificaciones en el próximo proceso.
+
+1. Landing Page: Contratación Estatal Colombia (/secop)
+
+Enfocada en empresas que pierden contratos públicos por falta de experiencia operando SECOP II o errores en los pliegos.
+• Meta Title: Outsourcing de Licitaciones en SECOP II Colombia | LicitadorPro
+• Meta Description: Externaliza tu área de licitaciones públicas en Colombia. Estructuramos, revisamos y radicamos tus ofertas en SECOP II sin errores de forma.
+• H1 (Hero): Deja de perder contratos con el Estado por errores en SECOP II.
+• Subtítulo: Gestionamos tu registro en el RUP, auditamos los pliegos de condiciones y radicamos tu oferta a tiempo. Tú te enfocas en ejecutar el contrato; nosotros en ganarlo.
+• CTA Principal (WhatsApp): Quiero cotizar mi próxima licitación en SECOP
+• Puntos de dolor cubiertos:
+	• Descalificaciones por no responder a tiempo las observaciones o subsanaciones.
+	• Falta de tiempo del equipo interno para leer pliegos de 200+ páginas.
+	• Errores en la carga de anexos financieros, jurídicos o técnicos en la plataforma.
+• Preguntas Frecuentes (Bloque GEO/SEO):
+	• ¿Qué necesito para licitar en SECOP II por primera vez? (Explicación breve sobre creación de usuario, RUP en Cámara de Comercio y validación de capacidad financiera).
+	• ¿Pueden revisar una licitación que cierra esta misma semana? (Respuesta enfocada en auditoría exprés de requisitos habilitantes).
+
+2. Landing Page: Licitaciones Internacionales y ONU (/onu)
+
+Enfocada en proveedores, consultores y empresas colombianas/latinas que quieren venderle a agencias de Naciones Unidas (UNGM, PNUD, UNICEF, ACNUR) y banca multilateral.
+• Meta Title: Consultoría y Licitaciones ONU (UNGM) para Empresas | LicitadorPro
+• Meta Description: Vende tus productos o servicios a agencias de la ONU. Te acompañamos en el registro UNGM, traducción técnica y presentación de propuestas (RFP/RFQ).
+• H1 (Hero): Convierte a las agencias de la ONU en tu próximo cliente recurrente.
+• Subtítulo: Te guiamos desde la inscripción y validación de nivel en UNGM hasta la estructuración de propuestas técnicas y financieras bajo estándares internacionales.
+• CTA Principal (WhatsApp): Asesoría para venderle a la ONU
+• Puntos de dolor cubiertos:
+	• Barrera de idioma y desconocimiento de formatos internacionales (ITB, RFQ, RFP).
+	• Trámites de registro bloqueados en el portal UNGM por documentación incompleta.
+	• Desconocimiento de los criterios de evaluación de sostenibilidad y cumplimiento de Naciones Unidas.
+• Preguntas Frecuentes (Bloque GEO/SEO):
+	• ¿Una empresa pyme en Colombia puede licitar con Naciones Unidas? (Sí, explicación sobre los niveles Básico, Nivel 1 y Nivel 2 en UNGM).
+	• ¿Las propuestas para la ONU deben presentarse en inglés? (Depende de la agencia y el país de ejecución; detallamos el soporte bilingüe).
+
+3. Landing Page: Proveedores Corporativos (/ariba-oracle)
+
+Enfocada en empresas B2B invitadas a licitar con grandes corporaciones (petróleo, minería, telecomunicaciones, banca, consumo masivo) que exigen plataformas complejas.
+• Meta Title: Soporte y Gestión de Licitaciones en SAP Ariba y Oracle | LicitadorPro
+• Meta Description: ¿Te invitaron a licitar en SAP Ariba u Oracle y no sabes cómo operar la plataforma? Gestionamos tu onboarding, homologación y carga de ofertas.
+• H1 (Hero): No pierdas tu cuenta corporativa por trabas en SAP Ariba u Oracle.
+• Subtítulo: Nos encargamos del onboarding de proveedores, carga de cuestionarios de homologación, subastas inversas y radicación de ofertas en portales corporativos.
+• CTA Principal (WhatsApp): Ayuda urgente con SAP Ariba / Oracle
+• Puntos de dolor cubiertos:
+	• Invitaciones a licitar que vencen en 48 horas sin tener el perfil de proveedor aprobado.
+	• Bloqueos técnicos con certificados, pólizas y matrices de precios en Excel cargadas al sistema.
+	• Nerviosismo y errores de digitación durante subastas inversas en vivo.
+• Preguntas Frecuentes (Bloque GEO/SEO):
+	• ¿Cuánto tarda activar una cuenta de proveedor en SAP Ariba? (Diferencia entre cuenta estándar gratuita y cuenta empresarial, y tiempos de validación).
+	• ¿Qué pasa si me invitaron a una licitación en Oracle ERP y no tengo usuario? (Proceso de registro acelerado para no perder la ventana de oferta).
+
+Implementación técnica rápida (Next.js + Tailwind)
+
+Para mantener la coherencia con tu manual de marca (MARK v1.0), configura estas variables en tu tailwind.config.ts antes de generar las vistas:
+typescript
+colors: {
+  obsidian: '#0B132B',   // Fondos principales oscuros y tipografía principal en claro
+  brass: '#B8860B',      // Botones CTA, bordes destacados y acentos
+  alabaster: '#F6F5FA',  // Fondo editorial claro (contraste chiaroscuro)
+}
+Usa el código con precaución.

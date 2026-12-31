@@ -1,0 +1,100 @@
+Manual de Identidad de Marca: LicitadorPro
+
+Dominio: licitadorpro.com
+Concepto Rector: Rigor Arquitectónico & Precisión Contractual
+Estética Visual: Claroscuro Editorial (Tinta Profunda sobre Papel Alabastro y Latón Cepillado)
+
+1. Esencia y Posicionamiento de Marca
+
+LicitadorPro no es un software genérico ni un robot experimental; es una firma de ingeniería y gestión de licitaciones impulsada por tecnología propia. Mientras el mercado ofrece plataformas complejas que dejan el trabajo pesado al cliente, LicitadorPro asume la carga operativa con precisión quirúrgica para que empresas e independientes ganen contratos en SECOP, Naciones Unidas (UNGM), SAP Ariba y Oracle.
+• Propósito: Eliminar la fricción operativa, jurídica y documental de la contratación pública y corporativa.
+• Promesa de Marca: "Tú ejecutas el contrato; nosotros aseguramos que llegues habilitado, puntual y competitivo a la adjudicación."
+• Arquetipo de Marca: El Arquitecto Estratégico (combina la autoridad técnica del Sabio con el orden, la estructura y el control del Gobernante).
+• Personalidad: Sobria, meticulosa, resolutiva, ejecutiva y confiable. Nunca improvisada, estridente ni excesivamente coloquial.
+
+2. Sistema Visual: El Principio Claroscuro
+
+Para diferenciarse de las startups tecnológicas genéricas (que abusan de morados, azules eléctricos y brillos artificiales), LicitadorPro adopta la estética de los documentos oficiales de alto nivel, la arquitectura moderna y la banca privada suiza.
+El sistema se construye sobre el Claroscuro: superficies luminosas de papel técnico para la lectura extensa de pliegos y matrices, contrastadas con bloques de tinta obsidiana profunda para la toma de decisiones y la autoridad ejecutiva.
+
+Paleta de Colores Oficial
+
+
+Modo Claro (Superficie de Trabajo y Documentación)
+
+• Papel Alabastro (Fondo Principal): #F7F6F2 — Blanco cálido tipo papel de algodón. Reduce la fatiga visual al revisar pliegos largos y evita el brillo artificial de pantalla.
+• Marfil Técnico (Tarjetas y Contenedores): #EFECE6 — Tono secundario para separar bloques de información sin usar bordes pesados.
+• Tinta Obsidiana (Texto Principal y Encabezados): #111315 — Negro carbón profundo de máxima legibilidad y sobriedad editorial.
+• Pizarra Jurídica (Texto Secundario y Metadatos): #4A5058 — Gris neutro frío para notas al pie, fechas límite y referencias normativas.
+
+Modo Oscuro (Torre de Control y Presentación Ejecutiva)
+
+• Obsidiana Profunda (Fondo Oscuro Principal): #0D0F12 — Negro arquitectónico mate para paneles de control, portadas de propuestas y modo nocturno.
+• Grafito Estructural (Tarjetas en Modo Oscuro): #171A1F — Elevación sutil para tablas de viabilidad y estados de cuenta.
+• Pergamino Claro (Texto sobre Oscuro): #F2F0EA — Blanco suavizado para lectura cómoda sin deslumbramiento.
+
+Acentos Estratégicos (Uso Estrictamente Funcional)
+
+• Latón Cepillado / Oro Contractual (Acento Primario de Marca): #A67C37 (en modo claro) / #C59B52 (en modo oscuro) — Evoca sello oficial, adjudicación y valor adjudicado. Se usa únicamente en botones principales, indicadores de "Aplica / Viable" y detalles del monograma.
+• Verde Adjudicación (Estado Positivo): #1E5631 — Para requisitos habilitantes cumplidos y pólizas vigentes.
+• Terracota Alerta (Riesgo / Subsanación): #9E2A2B — Para fechas de cierre críticas, cláusulas restrictivas o documentos vencidos.
+• Línea de Cota (Bordes y Divisores): #D8D4CC (claro) / #2A2E35 (oscuro) — Líneas finas de 1px que estructuran la interfaz como un plano técnico.
+
+3. Sistema Tipográfico
+
+La tipografía combina una fuente con serifa editorial de corte jurídico-institucional para transmitir autoridad, junto con una sans-serif geométrica de alta precisión para tablas, cifras financieras y datos técnicos.
+• Tipografía de Autoridad (Títulos y Portadas): Newsreader o Libre Baskerville (Google Fonts).
+	• Uso: Titulares principales, nombres de sección en propuestas técnicas y portadas de informes de viabilidad.
+	• Estilo: Pesos Regular (400) y SemiBold (600), con interletraje ligeramente cerrado (-0.02em).
+• Tipografía Funcional (Interfaz, Cuerpo y Matrices): Plus Jakarta Sans o Inter (Google Fonts).
+	• Uso: Texto corrido, menús de la plataforma, fichas de diagnóstico y formularios.
+	• Estilo: Pesos Regular (400), Medium (500) y Bold (700).
+• Tipografía Tabular / Datos (Códigos UNSPSC, Presupuestos y Plazos): JetBrains Mono o IBM Plex Mono.
+	• Uso: Números de proceso SECOP/UNGM, indicadores de liquidez, códigos de clasificación y fechas de cierre. Garantiza que las cifras queden perfectamente alineadas en columnas.
+
+4. Logotipo y Sistema Gráfico
+
+
+Construcción del Símbolo (Monograma LP)
+
+El isotipo consiste en una escuadra arquitectónica cerrada que forma una "L" estructural en tinta obsidiana, interceptada por un vértice ascendente en latón cepillado que completa la "P". Representa la validación de requisitos (el ángulo recto de cumplimiento) y la adjudicación del contrato (el vector ascendente).
+
+Reglas de Uso del Logotipo
+
+1. Versión Principal (Fondo Claro): Monograma en #111315 y #A67C37 + tipografía LicitadorPro en #111315 sobre fondo #F7F6F2.
+2. Versión Invertida (Fondo Oscuro): Monograma en #F2F0EA y #C59B52 + tipografía LicitadorPro en #F2F0EA sobre fondo #0D0F12.
+3. Versión Monocromática (Sellos y Encabezados de Pliegos): Tinta negra pura (#000000) o blanco puro (#FFFFFF) para documentos legales que requieren impresión o firma digital.
+4. Área de Protección: Mantener siempre un margen libre equivalente a la altura de la letra "L" del logotipo alrededor de todo el conjunto.
+
+Lenguaje Visual e Iconografía (Anti-Cliché)
+
+• Prohibido: Ilustraciones 3D genéricas, cerebros digitales, circuitos brillantes, robots, manos estrechándose de banco de imágenes o degradados neón.
+• Permitido: Diagramas de flujo lineales de 1.5px, retículas visibles tipo plano arquitectónico, tablas de doble entrada, sellos de verificación minimalistas y fotografía documental en blanco y negro de alto contraste (infraestructura, ingeniería, firma de planos, arquitectura corporativa).
+
+5. Voz, Tono y Mensajes Clave
+
+La comunicación de LicitadorPro habla el idioma de los gerentes, directores de proyectos, abogados contractuales y contratistas experimentados.
+
+Pilares de Comunicación
+
+1. Directo al criterio: No adornamos el mensaje. Decimos claramente si un proceso es viable o no y por qué.
+2. Dominio del ecosistema: Hablamos con propiedad sobre RUP, capacidad residual, índices de liquidez, códigos UNSPSC, pliegos tipo, RFP de Naciones Unidas y subastas en Ariba/Oracle.
+3. Tranquilidad operativa: Transmitimos que el proceso está bajo control y dentro del cronograma.
+
+Ejemplos de Redacción (Antes vs. LicitadorPro)
+
+• Genérico: "¡Potencia tus licitaciones con nuestra increíble tecnología inteligente!"
+• LicitadorPro: "Revisamos tus documentos habilitantes, filtramos procesos viables en SECOP, ONU y Ariba, y estructuramos tu oferta lista para radicar."
+• Genérico: "Nuestro sistema analizó el PDF y encontró algunos problemas."
+• LicitadorPro: "Diagnóstico de Viabilidad — Proceso LP-042: Cumples el 100% de capacidad financiera, pero el pliego exige experiencia específica en código 72101500 no acreditada en tu RUP actual. Recomendación: No presentar."
+
+Eslóganes Oficiales
+
+• Principal: Ingeniería operativa para ganar licitaciones.
+• Secundario (Comercial): De los pliegos a la adjudicación, sin carga operativa para tu empresa.
+
+6. Aplicaciones Clave de Marca
+
+• Portal Web (licitadorpro.com): Diseño editorial de una sola columna ancha con cabecera fija en obsidiana (#0D0F12), secciones alternadas en Papel Alabastro (#F7F6F2) y tarjetas de servicios con bordes finos (1px) y numeración romana (I. Habilitación, II. Registro en Portales, III. Radar de Oportunidades, IV. Auditoría de Pliegos, V. Estructuración de Oferta).
+• Ficha Ejecutiva de Viabilidad (Entregable al Cliente): Documento PDF de una página en fondo alabastro con encabezado oscuro, semáforo sobrio (Latón / Verde / Terracota), resumen de presupuesto oficial, pólizas requeridas y veredicto firmado.
+• Papelería y Firma Corporativa: Tarjetas de presentación en papel algodón mate de 350g con golpe en seco (relieve) para el monograma y estampado metálico en latón para los datos de contacto.
